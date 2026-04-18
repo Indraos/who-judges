@@ -3,6 +3,10 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# who-judges run artifacts
+logs/
+
+
 # C extensions
 *.so
 
